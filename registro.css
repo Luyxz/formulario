@@ -1,0 +1,78 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+.form-container {
+    background-color: #144704;
+    padding: 30px;
+    border-radius: 5px; 
+    max-width: 400px; 
+    width: 90%; 
+    text-align: center; 
+}
+
+
+h1 {
+    font-size: 2em;
+    color: #ffffff; 
+    margin-top: 0;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+    width: calc(100% - 20px); 
+    padding: 12px 10px;
+    margin-bottom: 15px; 
+    border: none; 
+    border-radius: 4px; 
+    background-color: #ffffff; 
+    color: #333; 
+    font-size: 1em;
+    box-sizing: border-box; 
+    transition: background-color 0.3s ease;
+}
+
+select:focus {
+    outline: none; 
+    background-color: #e0ffe0; 
+}
+
+
+button[type="submit"] {
+    background-color: #00b300; 
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1em;
+    font-weight: bold;
+    width: 100%;
+    margin-top: 15px; 
+}
+
+button[type="submit"]:hover {
+    background-color: #009900; 
+}
+.account-prompt {
+    text-align: center;
+    margin-top: 20px; 
+    font-size: 0.95em;
+    color: #fff5f5; 
+}
+.register-link {
+    color:#beebb1
+}
+

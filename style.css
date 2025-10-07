@@ -1,0 +1,86 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: url(fondo.jpg); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.login-box {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 5px;
+    max-width: 350px;
+    width: 90%;
+}
+
+
+.logo-area {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo {
+    width: 200px; 
+    vertical-align: middle;
+}
+
+
+
+h1 {
+    font-size: 1.4em;
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+
+label {
+    display: block;
+    font-size:1em;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #d4d4d4;
+    border-radius: 4px;
+    box-sizing: border-box; 
+    font-size: 1em;
+}
+
+
+
+button {
+    background-color: #00b300; 
+    color: rgb(255, 255, 255);
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1em;
+    width: 100%;
+}
+
+button[type="submit"]:hover {
+    background-color: #007c00; 
+}
+
+
+.account-prompt {
+    text-align: center;
+    margin-top: 20px; 
+    font-size: 0.95em;
+    color: #555; 
+}
+
+
+

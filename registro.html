@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro | Telecom Network</title>
+    <link rel="stylesheet" href="registro.css"> 
+</head>
+<body>
+    
+    <div class="form-container">
+        
+        <h1>Registro de Nuevo Usuario</h1>
+        <form action="/registro" method="POST">
+            
+            <input type="text" id="nombre" name="nombre" required placeholder="Nombre">
+            
+            <input type="email" id="email_reg" name="email" required placeholder="Email"> 
+            
+            <input type="password" id="password_reg" name="password" required placeholder="Contraseña">
+            
+            <input type="password" id="confirm_password" name="confirm_password" required placeholder="Confirmar Contraseña">
+            
+            <select id="pais" name="pais">
+                <option value="" disabled selected>Selecciona un País</option>
+                <option value="es">España</option>
+                <option value="mx">México</option>
+                <option value="ar">Argentina</option>
+                <option value="pe">Perú</option>
+                <option value="ve">Venezuela</option>
+                <option value="py">Paraguay</option>
+                <option value="co">Colombia</option>
+            </select>
+            
+            <button type="submit">Registrarse</button>
+             <p class="account-prompt">Ya tienes cuenta
+                <a href="login.html" class="register-link">Inicia Sesion</a>
+            
+        </form>
+        
+    </div>
+    
+</body>
+</html>
